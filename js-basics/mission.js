@@ -60,7 +60,7 @@ for (let i = 1; i <= 9; i++) {
     if (i < 7) console.log(`${i}개월: ${exFee}원`);
     if (i === 9) {
         let exFeeSlice = String(exFee).slice(0, 1);
-        console.log(`9개월째에 누적 ${exFee}원으로 ${exFeeSlice}0만원 이상이 됩니다.`);
+        console.log(`${i}개월째에 누적 ${exFee}원으로 ${exFeeSlice}0만원 이상이 됩니다.`);
     }
 }
 
