@@ -49,8 +49,8 @@ switch (day) {
         break;
 }
 let fee = baseFee + exCharge;
-let userFee = (isMember ? Math.round(fee * 0.9) : fee) - (hasCoupon ? 5000 : 0);
-console.log(`수영기초 ${dayNam}반 · 회원 → 월 수강료 ${userFee}원`);
+let userFee = (isMember ? Math.round(fee * 0.9) : fee) - (isMember && hasCoupon ? 5000 : 0);
+console.log(`${course} ${dayNam}반 · ${isMember ? "회원" : "비회원"} → 월 수강료 ${userFee}원`);
 /*
 #### 4단계. 누적 수강료
 */
